@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../../core/widgets/custom_button.dart';
 import '../../add_products/presentation/add_product_view.dart';
+import '../../orders/presentation/orders_view.dart';
 
 class DashboardViewBody extends StatelessWidget {
   const DashboardViewBody({super.key});
@@ -22,12 +23,12 @@ class DashboardViewBody extends StatelessWidget {
           const SizedBox(
             height: 16,
           ),
-          // CustomButton(
-          //   onPressed: () {
-          //     Navigator.pushNamed(context, OrdersView.routeName);
-          //   },
-          //   text: 'View Orders',
-          // ),
+          CustomButton(
+            onPressed: () {
+              Navigator.pushNamed(context, OrdersView.routeName);
+            },
+            text: 'View Orders',
+          ),
         ],
       ),
     );
