@@ -45,6 +45,7 @@ dependencies:
   firebase_storage: ^13.4.6
   supabase_flutter: ^2.17.2
   modal_progress_hud_nsn: ^0.5.1
+  cached_network_image: ^4.0.3
 
 dev_dependencies:
   flutter_test:
