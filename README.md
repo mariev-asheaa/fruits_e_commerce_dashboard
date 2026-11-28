@@ -15,7 +15,7 @@ The dashboard is intended for store administrators who need to manage the catalo
 - Customer-order listing and order-management flows.
 - Order filtering and status-management functionality.
 
-## 2. Screenshots and demo
+## 2. Screenshots
 
 ![E_commerce app](E_commerce%20app.png)
 
